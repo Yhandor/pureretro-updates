@@ -1,0 +1,7 @@
+{
+  "version": "1.2",
+  "sha256": "f5c0ba2777a2b4118048f998407162a4a999f393148b8dd0dfd70d3be6377ddd",
+  "notes": "Black bars cut live while the video plays (bars that come and go), repeat votes get a chat reply instead of a +1",
+  "minApp": "1.0.0",
+  "appUrl": ""
+}
