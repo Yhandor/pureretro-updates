@@ -1,7 +1,7 @@
 {
-  "version": "1.2",
-  "sha256": "f5c0ba2777a2b4118048f998407162a4a999f393148b8dd0dfd70d3be6377ddd",
-  "notes": "Black bars cut live while the video plays (bars that come and go), repeat votes get a chat reply instead of a +1",
+  "version": "1.3",
+  "sha256": "180dfe83c57dc52a09d3cd181972b67f992c5eb9d781eb637620cf3768010e4b",
+  "notes": "Black bar crop is found once near the start of each video and locked in, no more zooming in and out mid-game",
   "minApp": "1.0.0",
   "appUrl": ""
 }
